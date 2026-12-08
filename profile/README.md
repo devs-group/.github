@@ -10,14 +10,14 @@ We design, build and operate custom software, production AI agents and cloud-nat
 
 ## Core Services
 
-- **[AI Agents & Workflow Automation (KI-Agentur Schweiz)](https://devs-group.ch/leistungen/kuenstliche-intelligenz/)** — Production AI agents, RAG, MCP integrations and sovereign Swiss LLM hosting (including Apertus 1.5)
+- **[AI Agents & Workflow Automation (KI-Agentur Schweiz)](https://devs-group.ch/leistungen/kuenstliche-intelligenz/)** — Production AI agents, RAG, MCP integrations and sovereign Swiss LLM hosting
 - **[Custom Software Development](https://devs-group.ch/leistungen/backend-and-frontend/)** — Go and Python backends, Vue.js frontends, ERP/API integrations and legacy modernisation
 - **[AI-Assisted Software Engineering](https://devs-group.ch/leistungen/ki-softwareentwicklung/)** — Coding agents paired with senior architecture, automated guardrails and prototype-to-production hardening
 - **[Kubernetes, DevOps & Platform Engineering](https://devs-group.ch/leistungen/kubernetes-and-infrastruktur/)** — Swiss cloud and on-premise clusters, CI/CD, Terraform/IaC and observability
 
 ## Selected Engineering Guides
 
-- [Running Apertus 1.5 (Swiss AI Model) in Production](https://devs-group.ch/blog/apertus-ki-schweiz-produktiv-einsetzen/) ([EN](https://devs-group.ch/en/blog/running-apertus-swiss-ai-in-production/))
+- [Enterprise AI Agents: Practical Examples, Architecture and Costs](https://devs-group.ch/blog/ki-agenten-unternehmen-beispiele-architektur/) ([EN](https://devs-group.ch/en/blog/enterprise-ai-agents-examples-architecture/))
 - [Running MCP Servers in Go in Production](https://devs-group.ch/blog/mcp-server-in-go-produktiv-betreiben/) ([EN](https://devs-group.ch/en/blog/running-mcp-servers-in-go/))
 - [Integrating the bexio API in Go with OAuth2, Rate Limits & MCP](https://devs-group.ch/blog/bexio-api-integration-go-mcp-schweiz/) ([EN](https://devs-group.ch/en/blog/bexio-api-integration-go-mcp-switzerland/))
 - [Sovereign AI Inference in Switzerland (CHF Provider Comparison)](https://devs-group.ch/blog/souveraene-ki-inferenz-schweiz/) ([EN](https://devs-group.ch/en/blog/sovereign-ai-inference-switzerland/))
